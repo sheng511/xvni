@@ -1,0 +1,13 @@
+{
+  "build_command": "npm install",
+  "start_command": "node server.js",
+  "volumes": [
+    {
+      "path": "/app/data",
+      "name": "dasheng-data"
+    }
+  ],
+  "variables": {
+    "JWT_SECRET": "your-jwt-secret-change-in-production"
+  }
+}
